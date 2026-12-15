@@ -108,7 +108,7 @@ async function createWindow() {
     }
   });
 
-  await mainWindow.loadURL(origin);
+  await mainWindow.loadURL(`${origin}?desktop=1`);
   mainWindow.on('closed', () => { mainWindow = null; });
 }
 
